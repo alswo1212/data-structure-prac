@@ -51,8 +51,9 @@ js(혹은 ts) 로 자료구조를 메모장에 손코딩 가능하게 만들기
   - [ ] Circular Linked List
 - [x] Deque
   - [ ] Circular Deque
-- [ ] Heap
+- [x] Heap
 - [x] Stack
+- [x] Tree
 - [ ] BST
 - [ ] Fenwick Tree
 - [ ] Segment Tree
