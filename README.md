@@ -54,20 +54,20 @@ js(혹은 ts) 로 자료구조를 메모장에 손코딩 가능하게 만들기
 - [x] Heap
 - [x] Stack
 - [x] Tree
-- [ ] BST
-- [ ] Fenwick Tree
-- [ ] Segment Tree
-- [ ] Radix Tree
-- [ ] Treap
-- [ ] Splay Tree
-- [ ] AVL Tree
-- [ ] RB Tree
-- [ ] KD-Tree
-- [ ] QuadTree
-- [ ] Octree
-- [ ] Suffix Automaton
-- [ ] Suffix Tree
-- [ ] B-Tree
-- [ ] B+ Tree
-- [ ] R-Tree
-- [ ] LSM Tree
+  - [ ] BST
+  - [ ] Fenwick Tree
+  - [ ] Segment Tree
+  - [ ] Radix Tree
+  - [ ] Treap
+  - [ ] Splay Tree
+  - [ ] AVL Tree
+  - [ ] RB Tree
+  - [ ] KD-Tree
+  - [ ] QuadTree
+  - [ ] Octree
+  - [ ] Suffix Automaton
+  - [ ] Suffix Tree
+  - [ ] B-Tree
+  - [ ] B+ Tree
+  - [ ] R-Tree
+  - [ ] LSM Tree
