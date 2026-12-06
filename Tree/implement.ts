@@ -13,7 +13,7 @@ function* preorder<T>(node: TreeNode<T>): Generator<TreeNode<T>>{
 // 자식이 여러개 있을 수 있어서 중위 순회는 제외
 // 순회 - 후위 순회
 function* postorder<T>(node: TreeNode<T>): Generator<TreeNode<T>>{
-  for (const child of node.children) yield* preorder(child);
+  for (const child of node.children) yield* postorder(child);
   yield node;
 }
 
