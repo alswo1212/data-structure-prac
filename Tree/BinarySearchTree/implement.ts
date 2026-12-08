@@ -54,10 +54,11 @@ const postorder = function* <T>(root: BSTLink<T>): Generator<T> {
     // 오른쪽 서브트리가 남아 있으면 먼저 처리하고, 끝났으면 자신을 방문한다
     if (top.right && top.right !== lastVisited) {
       cur = top.right;
-    } else {
-      yield top.value;
-      lastVisited = stack.pop()!;
+      continue;
     }
+
+    yield top.value;
+    lastVisited = stack.pop()!;
   }
 };
 
